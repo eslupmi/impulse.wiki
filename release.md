@@ -1,7 +1,9 @@
-* Bump the Python bugfix version in the **Dockerfile** (if possible)
-* Verify that **images** are present in the latest version of **docs.impulse.bot**
-* Update the **Features** section on the website
-* Check migrations on **prod** stage
-* Create a **release** in GitHub
-* Close the **milestone** in GitHub
-* **Publish** posts after release
+* [m] Bump the Python bugfix version in the **Dockerfile** (if possible)
+* [m] Verify that **images** are present and correct in the latest version of **docs.impulse.bot**
+* [m] Update the **Features** section on the website
+* [a] Check migrations on **prod** stage
+* [a] Create a **release** in GitHub
+* [m] Close the **milestone** in GitHub
+* [m] **Publish** posts after release
+
+(**a** - all, **m** - major,minor, **b** - bugfix)
