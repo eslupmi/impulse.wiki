@@ -6,4 +6,4 @@
 * [m] Close the **milestone** in GitHub
 * [m] **Publish** posts after release
 
-(**a** - all, **m** - major,minor, **b** - bugfix)
+(**a** - all, **m** - major, minor, **b** - bugfix)
