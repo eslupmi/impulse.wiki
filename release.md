@@ -3,10 +3,11 @@
 * [a] Check migrations on **prod** stage
 * [a] Create a **release** in GitHub
 * [m] Close the **milestone** in GitHub
-* [m] **Publish** posts after release
 
 ---
 
+* [m] Update version in community **Helm**
+* [m] **Publish** posts about new release
 * [m] Update the **Features** section on the website
 
 (**a** - all, **m** - major, minor, **b** - bugfix)
