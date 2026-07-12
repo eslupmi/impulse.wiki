@@ -7,7 +7,6 @@
 ---
 
 * [Mmb] Update version in community **Helm**
-* [-] **Publish** posts about new release
 * [Mm] Update the **Features** section on the website
 
 (**M** - major, **m** - minor, **b** - bugfix)
