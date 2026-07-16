@@ -5,7 +5,7 @@
 * [Mmb] Close the **milestone** in GitHub
 
 ---
-
+* [Mmb] Create Community Helm Chart release
 * [Mm] Update the **Features** section on the website
 
 (**M** - major, **m** - minor, **b** - bugfix)
